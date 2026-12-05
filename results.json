@@ -1,0 +1,444 @@
+{
+  "toolchain": "leanprover--lean4---v4.36.0",
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "results": [
+    {
+      "id": "SOL-01",
+      "chain": "solana",
+      "tier": "T1",
+      "property_class": "conservation",
+      "theorems": [
+        "transfer_conserves_total"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.52,
+        "theorems": {
+          "transfer_conserves_total": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.57,
+        "theorems": {
+          "transfer_conserves_total": {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "SOL-02",
+      "chain": "solana",
+      "tier": "T1",
+      "property_class": "access-control",
+      "theorems": [
+        "withdraw_unauthorized_noop"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.87,
+        "theorems": {
+          "withdraw_unauthorized_noop": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 1.1,
+        "theorems": {
+          "withdraw_unauthorized_noop": {
+            "axioms": [
+              "propext"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "SOL-03",
+      "chain": "solana",
+      "tier": "T2",
+      "property_class": "accounting-roundtrip",
+      "theorems": [
+        "deposit_withdraw_roundtrip"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 1.1,
+        "theorems": {
+          "deposit_withdraw_roundtrip": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.8,
+        "theorems": {
+          "deposit_withdraw_roundtrip": {
+            "axioms": [
+              "propext"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "SOL-04",
+      "chain": "solana",
+      "tier": "T2",
+      "property_class": "exactly-once",
+      "theorems": [
+        "release_twice_second_pays_zero"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.82,
+        "theorems": {
+          "release_twice_second_pays_zero": {
+            "axioms": [
+              "propext",
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 1.1,
+        "theorems": {
+          "release_twice_second_pays_zero": {
+            "axioms": [
+              "propext"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "SOL-05",
+      "chain": "solana",
+      "tier": "T3",
+      "property_class": "invariant",
+      "theorems": [
+        "swapX_product_nondecreasing"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 1.07,
+        "theorems": {
+          "swapX_product_nondecreasing": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": null
+    },
+    {
+      "id": "SOL-06",
+      "chain": "solana",
+      "tier": "T3",
+      "property_class": "access-control-after-rotation",
+      "theorems": [
+        "old_authority_cannot_act_after_rotation"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.75,
+        "theorems": {
+          "old_authority_cannot_act_after_rotation": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.83,
+        "theorems": {
+          "old_authority_cannot_act_after_rotation": {
+            "axioms": [
+              "propext"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-01",
+      "chain": "ethereum",
+      "tier": "T1",
+      "property_class": "conservation + allowance-accounting",
+      "theorems": [
+        "transferFrom_conserves_total",
+        "transferFrom_allowance_exact"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.49,
+        "theorems": {
+          "transferFrom_conserves_total": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          },
+          "transferFrom_allowance_exact": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.8,
+        "theorems": {
+          "transferFrom_conserves_total": {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "pass": true,
+            "reason": "ok"
+          },
+          "transferFrom_allowance_exact": {
+            "axioms": [
+              "propext"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-02",
+      "chain": "ethereum",
+      "tier": "T1",
+      "property_class": "access-control",
+      "theorems": [
+        "setValue_nonowner_noop"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.53,
+        "theorems": {
+          "setValue_nonowner_noop": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.55,
+        "theorems": {
+          "setValue_nonowner_noop": {
+            "axioms": [],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-03",
+      "chain": "ethereum",
+      "tier": "T2",
+      "property_class": "monotonicity",
+      "theorems": [
+        "vested_mono"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.35,
+        "theorems": {
+          "vested_mono": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.45,
+        "theorems": {
+          "vested_mono": {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-04",
+      "chain": "ethereum",
+      "tier": "T2",
+      "property_class": "threshold-quorum",
+      "theorems": [
+        "execute_requires_threshold_distinct_owners"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.51,
+        "theorems": {
+          "execute_requires_threshold_distinct_owners": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.53,
+        "theorems": {
+          "execute_requires_threshold_distinct_owners": {
+            "axioms": [],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-05",
+      "chain": "ethereum",
+      "tier": "T3",
+      "property_class": "reentrancy-safety",
+      "theorems": [
+        "reentrant_run_never_overpays"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.49,
+        "theorems": {
+          "reentrant_run_never_overpays": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": {
+        "pass": true,
+        "compile_ok": true,
+        "seconds": 0.43,
+        "theorems": {
+          "reentrant_run_never_overpays": {
+            "axioms": [
+              "propext",
+              "Quot.sound"
+            ],
+            "pass": true,
+            "reason": "ok"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETH-06",
+      "chain": "ethereum",
+      "tier": "T3",
+      "property_class": "invariant",
+      "theorems": [
+        "swap0_product_nondecreasing"
+      ],
+      "stub": {
+        "pass": false,
+        "compile_ok": true,
+        "seconds": 0.37,
+        "theorems": {
+          "swap0_product_nondecreasing": {
+            "axioms": [
+              "sorryAx"
+            ],
+            "pass": false,
+            "reason": "uses sorry (sorryAx)"
+          }
+        }
+      },
+      "solution": null
+    }
+  ]
+}

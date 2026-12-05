@@ -1,0 +1,10 @@
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+build/
+# Runner scratch
+__pycache__/
+*.pyc
